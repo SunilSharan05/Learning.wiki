@@ -5,6 +5,6 @@ It is significant to understand that Container image pull form hub are vanilla a
 Let’s follow steps to create a SQL Server docker images having pre-created database schema.
 
 Steps1: Create SQL Server image from docker hub in your local, use below command 
-docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=Hcl@123!" -p 1433:1433 -d mcr.microsoft.com/mssql/server:2019-latest
+docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=Your_Password" -p 1433:1433 -d mcr.microsoft.com/mssql/server:2019-latest
 
--e to accept 
+
